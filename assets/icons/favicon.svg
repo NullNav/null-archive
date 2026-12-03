@@ -1,0 +1,22 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 100 100">
+
+    <rect
+        width="100"
+        height="100"
+        fill="#C6FF38"
+    />
+
+    <path
+        d="M26 20 H13 V80 H26
+           M74 20 H87 V80 H74
+           M35 70 V30 L65 70 V30"
+        fill="none"
+        stroke="#08090B"
+        stroke-width="7"
+        stroke-linecap="square"
+        stroke-linejoin="miter"
+    />
+
+</svg>

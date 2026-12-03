@@ -14,13 +14,11 @@
     <meta name="author" content="NullNav">
     <meta name="theme-color" content="#08090B">
 
-    <!-- Social sharing metadata -->
     <meta property="og:type" content="website">
     <meta property="og:title" content="NULL/ARCHIVE">
     <meta property="og:description"
         content="An independent archive of digital artwork and visual experiments.">
 
-    <!-- Typography -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
@@ -28,26 +26,21 @@
         href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
         rel="stylesheet">
 
-    <!-- Stylesheet -->
+    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
     <link rel="stylesheet" href="css/style.css">
 
-    <!-- JavaScript -->
     <script src="js/main.js" defer></script>
 </head>
 
 <body>
 
-    <!-- Accessibility -->
     <a class="skip-link" href="#main-content">
         Skip to content
     </a>
 
-    <!-- ========================================
-         ARCHIVE INITIALIZATION
-    ========================================= -->
+    <!-- Archive initialization -->
 
     <div class="archive-loader" id="archive-loader" aria-hidden="true" hidden>
-
         <div class="loader-content">
 
             <div class="loader-header">
@@ -71,7 +64,6 @@
             </div>
 
         </div>
-
     </div>
 
     <!-- Decorative interface elements -->
@@ -86,20 +78,22 @@
         </div>
     </div>
 
-    <!-- ========================================
-         GLOBAL NAVIGATION
-    ========================================= -->
+    <!-- Navigation -->
 
     <header class="site-header" id="site-header">
-
         <div class="header-container">
 
             <a class="site-logo" href="#home"
                 aria-label="NULL Archive home">
 
-                <span class="logo-symbol" aria-hidden="true">[N]</span>
-                <span class="logo-text">NULL/ARCHIVE</span>
+                <img
+                    class="logo-mark"
+                    src="assets/icons/logo-mark.svg"
+                    alt=""
+                    width="32"
+                    height="32">
 
+                <span class="logo-text">NULL/ARCHIVE</span>
             </a>
 
             <nav class="primary-navigation"
@@ -146,7 +140,6 @@
                     </li>
 
                 </ul>
-
             </nav>
 
             <div class="header-controls">
@@ -180,20 +173,12 @@
                 </button>
 
             </div>
-
         </div>
-
     </header>
-
-    <!-- ========================================
-         MAIN CONTENT
-    ========================================= -->
 
     <main id="main-content">
 
-        <!-- ====================================
-             01 — HERO
-        ===================================== -->
+        <!-- Hero -->
 
         <section class="hero-section" id="home"
             aria-labelledby="hero-title">
@@ -204,8 +189,8 @@
 
                     <div class="hero-status">
                         <span class="status-indicator"
-                            aria-hidden="true">
-                        </span>
+                            aria-hidden="true"></span>
+
                         <span>INDEPENDENT VISUAL ARCHIVE</span>
                     </div>
 
@@ -238,7 +223,6 @@
                         </span>
 
                     </div>
-
                 </div>
 
                 <figure class="hero-artwork" data-parallax>
@@ -249,13 +233,12 @@
                             src="assets/images/hero/the-absence.webp"
                             alt="Concept artwork of a solitary concrete structure in a fog-covered landscape"
                             class="hero-image"
-                            width="1920"
-                            height="1080"
+                            width="1672"
+                            height="941"
                             fetchpriority="high">
 
                         <div class="hero-image-overlay"
-                            aria-hidden="true">
-                        </div>
+                            aria-hidden="true"></div>
 
                         <span class="frame-corner top-left"
                             aria-hidden="true"></span>
@@ -286,7 +269,7 @@
 
                             <div>
                                 <h2>The Absence</h2>
-                                <p>Environment / Concept Study</p>
+                                <p>Environment / AI Concept Study</p>
                             </div>
 
                         </div>
@@ -302,7 +285,6 @@
                         </button>
 
                     </figcaption>
-
                 </figure>
 
                 <div class="hero-bottom">
@@ -319,12 +301,9 @@
                 </div>
 
             </div>
-
         </section>
 
-        <!-- ====================================
-             02 — ARCHIVE INFORMATION
-        ===================================== -->
+        <!-- Archive information -->
 
         <section class="archive-information"
             aria-labelledby="archive-information-title">
@@ -333,7 +312,9 @@
 
                 <div class="section-header" data-reveal>
 
-                    <span class="section-number">01 / INFORMATION</span>
+                    <span class="section-number">
+                        01 / INFORMATION
+                    </span>
 
                     <h2 id="archive-information-title">
                         A collection without boundaries.
@@ -383,16 +364,11 @@
                         </div>
 
                     </dl>
-
                 </div>
-
             </div>
-
         </section>
 
-        <!-- ====================================
-             03 — ARTWORK ARCHIVE
-        ===================================== -->
+        <!-- Artwork archive -->
 
         <section class="archive-section"
             id="archive"
@@ -413,11 +389,10 @@
 
                     <p>
                         Selected works and experimental studies.
+                        This collection uses AI-generated concept artwork.
                     </p>
 
                 </div>
-
-                <!-- Archive controls -->
 
                 <div class="archive-toolbar">
 
@@ -471,8 +446,10 @@
                             data-view="grid"
                             aria-pressed="true"
                             aria-label="Grid view">
+
                             <span aria-hidden="true">▦</span>
                             Grid
+
                         </button>
 
                         <button class="view-button"
@@ -480,8 +457,10 @@
                             data-view="index"
                             aria-pressed="false"
                             aria-label="Index view">
+
                             <span aria-hidden="true">☰</span>
                             Index
+
                         </button>
 
                         <button class="view-button"
@@ -489,12 +468,13 @@
                             data-view="focus"
                             aria-pressed="false"
                             aria-label="Focus view">
+
                             <span aria-hidden="true">□</span>
                             Focus
+
                         </button>
 
                     </div>
-
                 </div>
 
                 <div class="archive-results-bar">
@@ -503,23 +483,20 @@
                         SHOWING 06 / 06 ENTRIES
                     </p>
 
-                    <span>
-                        SORT: ARCHIVE ID
-                    </span>
+                    <span>SORT: ARCHIVE ID</span>
 
                 </div>
-
-                <!-- Artwork collection -->
 
                 <div class="artwork-collection"
                     id="artwork-collection"
                     data-view="grid">
 
-                    <!-- Artwork 001 -->
+                    <!-- The Absence -->
 
                     <article class="artwork-card"
                         data-artwork-id="001"
                         data-category="environment"
+                        data-medium="AI-generated concept artwork"
                         data-reveal>
 
                         <button class="artwork-trigger artwork-preview"
@@ -531,8 +508,8 @@
                             <img
                                 src="assets/images/hero/the-absence.webp"
                                 alt="A solitary concrete structure surrounded by dense fog"
-                                width="1920"
-                                height="1080"
+                                width="1672"
+                                height="941"
                                 loading="lazy"
                                 decoding="async">
 
@@ -569,11 +546,12 @@
 
                     </article>
 
-                    <!-- Artwork 002 -->
+                    <!-- Threshold -->
 
                     <article class="artwork-card"
                         data-artwork-id="002"
                         data-category="liminal"
+                        data-medium="AI-generated concept artwork"
                         data-reveal>
 
                         <button class="artwork-trigger artwork-preview"
@@ -585,8 +563,8 @@
                             <img
                                 src="assets/images/artworks/threshold.webp"
                                 alt="An empty underground corridor illuminated by fluorescent lights"
-                                width="1600"
-                                height="1200"
+                                width="1254"
+                                height="1254"
                                 loading="lazy"
                                 decoding="async">
 
@@ -623,11 +601,12 @@
 
                     </article>
 
-                    <!-- Artwork 003 -->
+                    <!-- After Hours -->
 
                     <article class="artwork-card"
                         data-artwork-id="003"
                         data-category="cyberpunk"
+                        data-medium="AI-generated concept artwork"
                         data-reveal>
 
                         <button class="artwork-trigger artwork-preview"
@@ -639,8 +618,8 @@
                             <img
                                 src="assets/images/artworks/after-hours.webp"
                                 alt="A futuristic industrial city illuminated by red lights at night"
-                                width="1600"
-                                height="1200"
+                                width="1448"
+                                height="1086"
                                 loading="lazy"
                                 decoding="async">
 
@@ -677,11 +656,12 @@
 
                     </article>
 
-                    <!-- Artwork 004 -->
+                    <!-- Unknown Mass -->
 
                     <article class="artwork-card"
                         data-artwork-id="004"
                         data-category="experimental"
+                        data-medium="AI-generated concept artwork"
                         data-reveal>
 
                         <button class="artwork-trigger artwork-preview"
@@ -692,9 +672,9 @@
 
                             <img
                                 src="assets/images/artworks/unknown-mass.webp"
-                                alt="A large dark sphere suspended above a still ocean"
-                                width="1600"
-                                height="1200"
+                                alt="An irregular black organic mass suspended beneath a circular rig in fog"
+                                width="1254"
+                                height="1254"
                                 loading="lazy"
                                 decoding="async">
 
@@ -724,18 +704,19 @@
                         </div>
 
                         <p class="artwork-description">
-                            A composition built around scale,
-                            geometric simplicity, and unexplained
+                            A study of suspended organic forms,
+                            unfamiliar materials, and unexplained
                             physical presence.
                         </p>
 
                     </article>
 
-                    <!-- Artwork 005 -->
+                    <!-- Synthetic Form -->
 
                     <article class="artwork-card"
                         data-artwork-id="005"
                         data-category="experimental"
+                        data-medium="AI-generated concept artwork"
                         data-reveal>
 
                         <button class="artwork-trigger artwork-preview"
@@ -746,9 +727,9 @@
 
                             <img
                                 src="assets/images/artworks/synthetic-form.webp"
-                                alt="An abstract metallic sculpture with reflective organic surfaces"
-                                width="1600"
-                                height="1200"
+                                alt="A white sculptural shell wrapped around a dark mechanical frame"
+                                width="1254"
+                                height="1254"
                                 loading="lazy"
                                 decoding="async">
 
@@ -785,11 +766,12 @@
 
                     </article>
 
-                    <!-- Artwork 006 -->
+                    <!-- Distant Signal -->
 
                     <article class="artwork-card"
                         data-artwork-id="006"
                         data-category="environment"
+                        data-medium="AI-generated concept artwork"
                         data-reveal>
 
                         <button class="artwork-trigger artwork-preview"
@@ -801,8 +783,8 @@
                             <img
                                 src="assets/images/artworks/distant-signal.webp"
                                 alt="A remote communication structure in an expansive barren landscape"
-                                width="1600"
-                                height="1200"
+                                width="1254"
+                                height="1254"
                                 loading="lazy"
                                 decoding="async">
 
@@ -863,7 +845,7 @@
 
                 </div>
 
-                <!-- Focus mode navigation -->
+                <!-- Focus navigation -->
 
                 <div class="focus-navigation"
                     id="focus-navigation"
@@ -890,22 +872,17 @@
                 <div class="archive-end-marker">
 
                     <span class="status-indicator"
-                        aria-hidden="true">
-                    </span>
+                        aria-hidden="true"></span>
 
                     <span>END OF CURRENT INDEX</span>
-
                     <span>VOL.001</span>
 
                 </div>
 
             </div>
-
         </section>
 
-        <!-- ====================================
-             04 — CREATIVE PROCESS
-        ===================================== -->
+        <!-- Creative process -->
 
         <section class="process-section"
             id="process"
@@ -924,7 +901,8 @@
                     </h2>
 
                     <p>
-                        From initial observation to final composition.
+                        A proposed creative workflow, illustrated
+                        with AI-generated concept imagery.
                     </p>
 
                 </div>
@@ -935,15 +913,15 @@
 
                         <img
                             src="assets/images/artworks/process-study.webp"
-                            alt="Concept development image showing the wireframe and geometry of a digital environment"
-                            width="1600"
-                            height="1200"
+                            alt="Architectural concept drawings of a monumental concrete gateway on a drafting table"
+                            width="1254"
+                            height="1254"
                             loading="lazy"
                             decoding="async">
 
                         <figcaption>
                             <span>PROCESS_REF: 001</span>
-                            <span>STRUCTURAL STUDY</span>
+                            <span>AI-GENERATED STRUCTURAL STUDY</span>
                         </figcaption>
 
                     </figure>
@@ -956,6 +934,7 @@
 
                             <div>
                                 <h3>Observation</h3>
+
                                 <p>
                                     Collecting visual references,
                                     studying environments, and
@@ -972,6 +951,7 @@
 
                             <div>
                                 <h3>Construction</h3>
+
                                 <p>
                                     Establishing composition,
                                     perspective, geometry,
@@ -987,6 +967,7 @@
 
                             <div>
                                 <h3>Atmosphere</h3>
+
                                 <p>
                                     Developing lighting,
                                     materials, color, and
@@ -1002,6 +983,7 @@
 
                             <div>
                                 <h3>Refinement</h3>
+
                                 <p>
                                     Reviewing the composition,
                                     refining details, and
@@ -1014,14 +996,10 @@
                     </ol>
 
                 </div>
-
             </div>
-
         </section>
 
-        <!-- ====================================
-             05 — ABOUT THE ARCHIVE
-        ===================================== -->
+        <!-- About -->
 
         <section class="about-section"
             id="about"
@@ -1058,10 +1036,12 @@
                         </p>
 
                         <div class="identity-status">
+
                             <span class="status-indicator"
-                                aria-hidden="true">
-                            </span>
+                                aria-hidden="true"></span>
+
                             Independent creative project
+
                         </div>
 
                     </div>
@@ -1101,16 +1081,11 @@
                         </div>
 
                     </div>
-
                 </div>
-
             </div>
-
         </section>
 
-        <!-- ====================================
-             06 — CONTACT
-        ===================================== -->
+        <!-- Contact -->
 
         <section class="contact-section"
             id="contact"
@@ -1168,8 +1143,10 @@
                             <a href="https://www.instagram.com/nullnav/"
                                 target="_blank"
                                 rel="noopener noreferrer">
+
                                 Instagram
                                 <span aria-hidden="true">↗</span>
+
                             </a>
                         </li>
 
@@ -1177,24 +1154,22 @@
                             <a href="https://www.tiktok.com/@nullnav"
                                 target="_blank"
                                 rel="noopener noreferrer">
+
                                 TikTok
                                 <span aria-hidden="true">↗</span>
+
                             </a>
                         </li>
 
                     </ul>
 
                 </div>
-
             </div>
-
         </section>
 
     </main>
 
-    <!-- ========================================
-         SYSTEM FOOTER
-    ========================================= -->
+    <!-- Footer -->
 
     <footer class="site-footer">
 
@@ -1203,7 +1178,16 @@
             <div class="footer-identity">
 
                 <a class="footer-logo" href="#home">
-                    NULL/ARCHIVE
+
+                    <img
+                        class="logo-mark"
+                        src="assets/icons/logo-mark.svg"
+                        alt=""
+                        width="24"
+                        height="24">
+
+                    <span>NULL/ARCHIVE</span>
+
                 </a>
 
                 <p>
@@ -1238,18 +1222,14 @@
         <div class="footer-system-bar">
 
             <span>SYS_STATUS: ONLINE</span>
-
             <span>END OF TRANSMISSION</span>
-
             <span>BUILD_001</span>
 
         </div>
 
     </footer>
 
-    <!-- ========================================
-         FULLSCREEN ARTWORK VIEWER
-    ========================================= -->
+    <!-- Artwork viewer -->
 
     <dialog class="artwork-viewer"
         id="artwork-viewer"
@@ -1365,9 +1345,7 @@
 
     </dialog>
 
-    <!-- ========================================
-         COMMAND PALETTE
-    ========================================= -->
+    <!-- Command palette -->
 
     <dialog class="command-palette"
         id="command-palette"

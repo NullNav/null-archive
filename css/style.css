@@ -128,9 +128,6 @@ input {
 button {
     color: inherit;
     cursor: pointer;
-}
-
-button {
     padding: 0;
     border: 0;
     border-radius: 0;
@@ -172,6 +169,8 @@ main,
 section[id] {
     scroll-margin-top: 16px;
 }
+
+/* Shared layout */
 
 .section-container,
 .hero-container,
@@ -258,6 +257,8 @@ section[id] {
     transform: translate(3px, -3px);
 }
 
+/* Accessibility */
+
 .skip-link {
     position: fixed;
     top: 16px;
@@ -272,6 +273,8 @@ section[id] {
 .skip-link:focus {
     transform: translateY(0);
 }
+
+/* Interface decorations */
 
 .interface-grid {
     position: fixed;
@@ -337,6 +340,8 @@ section[id] {
     width: 48px;
     height: 48px;
 }
+
+/* Archive initialization */
 
 .archive-loader {
     position: fixed;
@@ -408,6 +413,8 @@ section[id] {
     font-variant-numeric: tabular-nums;
 }
 
+/* Navigation */
+
 .site-header {
     position: sticky;
     top: 0;
@@ -436,11 +443,12 @@ section[id] {
     gap: 10px;
 }
 
-.logo-symbol {
-    color: var(--color-accent);
-    font-family: var(--font-mono);
-    font-size: 21px;
-    font-weight: 600;
+.logo-mark {
+    display: block;
+    flex-shrink: 0;
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
 }
 
 .logo-text {
@@ -574,6 +582,8 @@ section[id] {
 .menu-toggle[aria-expanded="true"] span:last-child {
     transform: translateY(-3.5px) rotate(-45deg);
 }
+
+/* Hero */
 
 .hero-section {
     padding-top: var(--space-5);
@@ -799,6 +809,8 @@ section[id] {
     border-color: var(--color-accent);
 }
 
+/* Archive information */
+
 .archive-information {
     padding-block: var(--section-spacing);
     border-top: 1px solid var(--color-border);
@@ -867,6 +879,8 @@ section[id] {
     color: var(--color-accent);
     font-size: clamp(24px, 3vw, 42px);
 }
+
+/* Artwork archive */
 
 .archive-section {
     padding-block: var(--section-spacing);
@@ -978,6 +992,8 @@ section[id] {
     display: grid;
     gap: var(--space-5);
 }
+
+/* Grid view */
 
 .artwork-collection[data-view="grid"] {
     grid-template-columns: repeat(12, minmax(0, 1fr));
@@ -1129,6 +1145,8 @@ section[id] {
     line-height: 1.8;
 }
 
+/* Index view */
+
 .artwork-collection[data-view="index"] {
     grid-template-columns: minmax(0, 1fr);
     gap: 0;
@@ -1179,6 +1197,8 @@ section[id] {
     height: 28px;
     font-size: 14px;
 }
+
+/* Focus view */
 
 .artwork-collection[data-view="focus"] {
     grid-template-columns: minmax(0, 1fr);
@@ -1298,6 +1318,8 @@ section[id] {
     margin-left: auto;
 }
 
+/* Creative process */
+
 .process-section {
     padding-block: var(--section-spacing);
     background: var(--color-surface);
@@ -1369,6 +1391,8 @@ section[id] {
     font-size: 14px;
     line-height: 1.8;
 }
+
+/* About */
 
 .about-section {
     padding-block: var(--section-spacing);
@@ -1481,6 +1505,8 @@ section[id] {
     background: var(--color-accent);
     content: "";
 }
+
+/* Contact */
 
 .contact-section {
     padding-block: var(--space-5) var(--section-spacing);
@@ -1600,6 +1626,8 @@ section[id] {
     border-color: var(--color-accent);
 }
 
+/* Footer */
+
 .site-footer {
     background: var(--color-surface);
     border-top: 1px solid var(--color-border);
@@ -1614,10 +1642,18 @@ section[id] {
 }
 
 .footer-logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
     font-family: var(--font-display);
     font-size: 24px;
     font-weight: 700;
     letter-spacing: -0.06em;
+}
+
+.footer-logo .logo-mark {
+    width: 24px;
+    height: 24px;
 }
 
 .footer-identity p {
@@ -1676,6 +1712,8 @@ section[id] {
     color: var(--color-accent);
 }
 
+/* Dialogs */
+
 dialog {
     padding: 0;
     border: 1px solid var(--color-border);
@@ -1686,6 +1724,8 @@ dialog {
 dialog::backdrop {
     background: rgb(0 0 0 / 85%);
 }
+
+/* Artwork viewer */
 
 .artwork-viewer {
     position: fixed;
@@ -1832,6 +1872,8 @@ dialog::backdrop {
     padding: var(--space-3) var(--page-gutter);
     border-top: 1px solid var(--color-border);
 }
+
+/* Command palette */
 
 .command-palette {
     width: min(600px, calc(100% - 32px));
@@ -1983,6 +2025,8 @@ dialog::backdrop {
     font-size: 13px;
 }
 
+/* Scroll reveal */
+
 .js-reveal-ready [data-reveal] {
     opacity: 0;
     transform: translateY(24px);
@@ -1996,6 +2040,8 @@ dialog::backdrop {
     opacity: 1;
     transform: translateY(0);
 }
+
+/* Animations */
 
 @keyframes status-pulse {
     0%,
@@ -2030,6 +2076,8 @@ dialog::backdrop {
     }
 }
 
+/* Desktop */
+
 @media (max-width: 1440px) {
     .header-controls {
         gap: var(--space-3);
@@ -2043,6 +2091,8 @@ dialog::backdrop {
         gap: var(--space-4);
     }
 }
+
+/* Tablet */
 
 @media (max-width: 1024px) {
     :root {
@@ -2203,6 +2253,8 @@ dialog::backdrop {
     }
 }
 
+/* Mobile */
+
 @media (max-width: 768px) {
     :root {
         --header-height: 64px;
@@ -2221,8 +2273,9 @@ dialog::backdrop {
         font-size: 15px;
     }
 
-    .logo-symbol {
-        font-size: 18px;
+    .site-logo .logo-mark {
+        width: 28px;
+        height: 28px;
     }
 
     .command-trigger {
@@ -2459,14 +2512,33 @@ dialog::backdrop {
     }
 }
 
+/* Small mobile */
+
 @media (max-width: 480px) {
     :root {
         --page-gutter: 16px;
         --section-spacing: 64px;
     }
 
+    .header-container {
+        gap: 8px;
+    }
+
     .header-controls {
         gap: 8px;
+    }
+
+    .site-logo {
+        gap: 6px;
+    }
+
+    .site-logo .logo-mark {
+        width: 24px;
+        height: 24px;
+    }
+
+    .logo-text {
+        font-size: 13px;
     }
 
     .command-trigger {
@@ -2576,6 +2648,8 @@ dialog::backdrop {
     }
 }
 
+/* Touch devices */
+
 @media (hover: none), (pointer: coarse) {
     .custom-cursor {
         display: none !important;
@@ -2593,6 +2667,8 @@ dialog::backdrop {
         padding-inline: 0;
     }
 }
+
+/* Reduced motion */
 
 @media (prefers-reduced-motion: reduce) {
     html {
@@ -2623,6 +2699,8 @@ dialog::backdrop {
         display: none !important;
     }
 }
+
+/* Print */
 
 @media print {
     body {
