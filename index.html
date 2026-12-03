@@ -1,0 +1,1546 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NULL/ARCHIVE — Independent Visual Archive</title>
+
+    <meta name="description"
+        content="NULL/ARCHIVE is an independent collection of digital environments, experimental artwork, and visual studies.">
+
+    <meta name="author" content="NullNav">
+    <meta name="theme-color" content="#08090B">
+
+    <!-- Social sharing metadata -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="NULL/ARCHIVE">
+    <meta property="og:description"
+        content="An independent archive of digital artwork and visual experiments.">
+
+    <!-- Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- JavaScript -->
+    <script src="js/main.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Accessibility -->
+    <a class="skip-link" href="#main-content">
+        Skip to content
+    </a>
+
+    <!-- ========================================
+         ARCHIVE INITIALIZATION
+    ========================================= -->
+
+    <div class="archive-loader" id="archive-loader" aria-hidden="true" hidden>
+
+        <div class="loader-content">
+
+            <div class="loader-header">
+                <span>NULL/ARCHIVE</span>
+                <span>SYS.001</span>
+            </div>
+
+            <p class="loader-message">
+                INITIALIZING ARCHIVE
+            </p>
+
+            <div class="loader-progress">
+                <div class="loader-progress-fill"
+                    id="loader-progress-fill">
+                </div>
+            </div>
+
+            <div class="loader-footer">
+                <span>LOADING VISUAL INDEX</span>
+                <span id="loader-percentage">000%</span>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Decorative interface elements -->
+
+    <div class="interface-grid" aria-hidden="true"></div>
+    <div class="noise-overlay" aria-hidden="true"></div>
+    <div class="custom-cursor" id="custom-cursor" aria-hidden="true"></div>
+
+    <div class="scroll-progress" aria-hidden="true">
+        <div class="scroll-progress-fill"
+            id="scroll-progress-fill">
+        </div>
+    </div>
+
+    <!-- ========================================
+         GLOBAL NAVIGATION
+    ========================================= -->
+
+    <header class="site-header" id="site-header">
+
+        <div class="header-container">
+
+            <a class="site-logo" href="#home"
+                aria-label="NULL Archive home">
+
+                <span class="logo-symbol" aria-hidden="true">[N]</span>
+                <span class="logo-text">NULL/ARCHIVE</span>
+
+            </a>
+
+            <nav class="primary-navigation"
+                id="primary-navigation"
+                aria-label="Main navigation">
+
+                <ul class="navigation-list">
+
+                    <li>
+                        <a class="navigation-link"
+                            href="#home"
+                            aria-current="location">
+                            <span class="navigation-number">01</span>
+                            Home
+                        </a>
+                    </li>
+
+                    <li>
+                        <a class="navigation-link" href="#archive">
+                            <span class="navigation-number">02</span>
+                            Archive
+                        </a>
+                    </li>
+
+                    <li>
+                        <a class="navigation-link" href="#process">
+                            <span class="navigation-number">03</span>
+                            Process
+                        </a>
+                    </li>
+
+                    <li>
+                        <a class="navigation-link" href="#about">
+                            <span class="navigation-number">04</span>
+                            About
+                        </a>
+                    </li>
+
+                    <li>
+                        <a class="navigation-link" href="#contact">
+                            <span class="navigation-number">05</span>
+                            Contact
+                        </a>
+                    </li>
+
+                </ul>
+
+            </nav>
+
+            <div class="header-controls">
+
+                <div class="system-status">
+                    <span class="status-indicator" aria-hidden="true"></span>
+                    <span>ARCHIVE ONLINE</span>
+                </div>
+
+                <button class="command-trigger"
+                    id="command-trigger"
+                    type="button"
+                    aria-label="Open command palette"
+                    aria-haspopup="dialog">
+
+                    <span>COMMAND</span>
+                    <kbd>Ctrl K</kbd>
+
+                </button>
+
+                <button class="menu-toggle"
+                    id="menu-toggle"
+                    type="button"
+                    aria-label="Toggle navigation"
+                    aria-controls="primary-navigation"
+                    aria-expanded="false">
+
+                    <span></span>
+                    <span></span>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <!-- ========================================
+         MAIN CONTENT
+    ========================================= -->
+
+    <main id="main-content">
+
+        <!-- ====================================
+             01 — HERO
+        ===================================== -->
+
+        <section class="hero-section" id="home"
+            aria-labelledby="hero-title">
+
+            <div class="hero-container">
+
+                <div class="hero-topbar">
+
+                    <div class="hero-status">
+                        <span class="status-indicator"
+                            aria-hidden="true">
+                        </span>
+                        <span>INDEPENDENT VISUAL ARCHIVE</span>
+                    </div>
+
+                    <span class="hero-volume">
+                        VOL.001 / 2026
+                    </span>
+
+                </div>
+
+                <div class="hero-heading" data-reveal>
+
+                    <p class="section-label">
+                        DIGITAL ART / ENVIRONMENTS / EXPERIMENTS
+                    </p>
+
+                    <h1 id="hero-title">
+                        BEYOND THE
+                        <span>VISIBLE.</span>
+                    </h1>
+
+                    <div class="hero-introduction">
+
+                        <p>
+                            An ongoing collection of imagined spaces,
+                            unfamiliar worlds, and digital compositions.
+                        </p>
+
+                        <span class="hero-index">
+                            INDEX_REF: 0001
+                        </span>
+
+                    </div>
+
+                </div>
+
+                <figure class="hero-artwork" data-parallax>
+
+                    <div class="hero-image-frame">
+
+                        <img
+                            src="assets/images/hero/the-absence.webp"
+                            alt="Concept artwork of a solitary concrete structure in a fog-covered landscape"
+                            class="hero-image"
+                            width="1920"
+                            height="1080"
+                            fetchpriority="high">
+
+                        <div class="hero-image-overlay"
+                            aria-hidden="true">
+                        </div>
+
+                        <span class="frame-corner top-left"
+                            aria-hidden="true"></span>
+
+                        <span class="frame-corner top-right"
+                            aria-hidden="true"></span>
+
+                        <span class="frame-corner bottom-left"
+                            aria-hidden="true"></span>
+
+                        <span class="frame-corner bottom-right"
+                            aria-hidden="true"></span>
+
+                        <div class="hero-image-label">
+                            <span>FEATURED ENTRY</span>
+                            <span>FIG.001</span>
+                        </div>
+
+                    </div>
+
+                    <figcaption class="hero-artwork-caption">
+
+                        <div class="featured-artwork-info">
+
+                            <span class="artwork-reference">
+                                NA_001
+                            </span>
+
+                            <div>
+                                <h2>The Absence</h2>
+                                <p>Environment / Concept Study</p>
+                            </div>
+
+                        </div>
+
+                        <button class="text-button artwork-trigger"
+                            type="button"
+                            data-artwork-id="001"
+                            aria-haspopup="dialog">
+
+                            View artwork
+                            <span aria-hidden="true">↗</span>
+
+                        </button>
+
+                    </figcaption>
+
+                </figure>
+
+                <div class="hero-bottom">
+
+                    <a class="scroll-indicator" href="#archive">
+                        <span aria-hidden="true">↓</span>
+                        Explore the archive
+                    </a>
+
+                    <span class="hero-coordinate">
+                        NULL/ARCHIVE — EST.2026
+                    </span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ====================================
+             02 — ARCHIVE INFORMATION
+        ===================================== -->
+
+        <section class="archive-information"
+            aria-labelledby="archive-information-title">
+
+            <div class="section-container">
+
+                <div class="section-header" data-reveal>
+
+                    <span class="section-number">01 / INFORMATION</span>
+
+                    <h2 id="archive-information-title">
+                        A collection without boundaries.
+                    </h2>
+
+                </div>
+
+                <div class="archive-information-layout">
+
+                    <div class="archive-description" data-reveal>
+
+                        <p>
+                            NULL/ARCHIVE documents environments,
+                            atmospheric compositions, and experimental
+                            visual concepts.
+                        </p>
+
+                        <p>
+                            Each entry exists as an individual study
+                            of space, light, form, and perception.
+                        </p>
+
+                    </div>
+
+                    <dl class="archive-statistics" data-reveal>
+
+                        <div class="statistic">
+                            <dt>Archive entries</dt>
+                            <dd id="archive-entry-count">06</dd>
+                        </div>
+
+                        <div class="statistic">
+                            <dt>Disciplines</dt>
+                            <dd>04</dd>
+                        </div>
+
+                        <div class="statistic">
+                            <dt>Established</dt>
+                            <dd>2026</dd>
+                        </div>
+
+                        <div class="statistic">
+                            <dt>Archive status</dt>
+                            <dd class="statistic-status">
+                                Ongoing
+                            </dd>
+                        </div>
+
+                    </dl>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ====================================
+             03 — ARTWORK ARCHIVE
+        ===================================== -->
+
+        <section class="archive-section"
+            id="archive"
+            aria-labelledby="archive-title">
+
+            <div class="section-container">
+
+                <div class="section-header archive-heading"
+                    data-reveal>
+
+                    <div>
+                        <span class="section-number">
+                            02 / VISUAL INDEX
+                        </span>
+
+                        <h2 id="archive-title">THE INDEX.</h2>
+                    </div>
+
+                    <p>
+                        Selected works and experimental studies.
+                    </p>
+
+                </div>
+
+                <!-- Archive controls -->
+
+                <div class="archive-toolbar">
+
+                    <div class="archive-filters"
+                        role="group"
+                        aria-label="Filter artwork by category">
+
+                        <button class="filter-button is-active"
+                            type="button"
+                            data-filter="all"
+                            aria-pressed="true">
+                            All works
+                        </button>
+
+                        <button class="filter-button"
+                            type="button"
+                            data-filter="environment"
+                            aria-pressed="false">
+                            Environments
+                        </button>
+
+                        <button class="filter-button"
+                            type="button"
+                            data-filter="liminal"
+                            aria-pressed="false">
+                            Liminal
+                        </button>
+
+                        <button class="filter-button"
+                            type="button"
+                            data-filter="cyberpunk"
+                            aria-pressed="false">
+                            Cyberpunk
+                        </button>
+
+                        <button class="filter-button"
+                            type="button"
+                            data-filter="experimental"
+                            aria-pressed="false">
+                            Experimental
+                        </button>
+
+                    </div>
+
+                    <div class="archive-view-controls"
+                        role="group"
+                        aria-label="Archive viewing mode">
+
+                        <button class="view-button is-active"
+                            type="button"
+                            data-view="grid"
+                            aria-pressed="true"
+                            aria-label="Grid view">
+                            <span aria-hidden="true">▦</span>
+                            Grid
+                        </button>
+
+                        <button class="view-button"
+                            type="button"
+                            data-view="index"
+                            aria-pressed="false"
+                            aria-label="Index view">
+                            <span aria-hidden="true">☰</span>
+                            Index
+                        </button>
+
+                        <button class="view-button"
+                            type="button"
+                            data-view="focus"
+                            aria-pressed="false"
+                            aria-label="Focus view">
+                            <span aria-hidden="true">□</span>
+                            Focus
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <div class="archive-results-bar">
+
+                    <p id="archive-results" aria-live="polite">
+                        SHOWING 06 / 06 ENTRIES
+                    </p>
+
+                    <span>
+                        SORT: ARCHIVE ID
+                    </span>
+
+                </div>
+
+                <!-- Artwork collection -->
+
+                <div class="artwork-collection"
+                    id="artwork-collection"
+                    data-view="grid">
+
+                    <!-- Artwork 001 -->
+
+                    <article class="artwork-card"
+                        data-artwork-id="001"
+                        data-category="environment"
+                        data-reveal>
+
+                        <button class="artwork-trigger artwork-preview"
+                            type="button"
+                            data-artwork-id="001"
+                            aria-label="View The Absence"
+                            aria-haspopup="dialog">
+
+                            <img
+                                src="assets/images/hero/the-absence.webp"
+                                alt="A solitary concrete structure surrounded by dense fog"
+                                width="1920"
+                                height="1080"
+                                loading="lazy"
+                                decoding="async">
+
+                            <span class="artwork-image-index">
+                                FIG.001
+                            </span>
+
+                            <span class="artwork-open-indicator"
+                                aria-hidden="true">
+                                ↗
+                            </span>
+
+                        </button>
+
+                        <div class="artwork-card-information">
+
+                            <div class="artwork-card-heading">
+                                <span class="artwork-reference">NA_001</span>
+                                <h3>The Absence</h3>
+                            </div>
+
+                            <div class="artwork-metadata">
+                                <span>Environment</span>
+                                <span>2026</span>
+                            </div>
+
+                        </div>
+
+                        <p class="artwork-description">
+                            A study of isolation, monumental scale,
+                            and the relationship between architecture
+                            and empty space.
+                        </p>
+
+                    </article>
+
+                    <!-- Artwork 002 -->
+
+                    <article class="artwork-card"
+                        data-artwork-id="002"
+                        data-category="liminal"
+                        data-reveal>
+
+                        <button class="artwork-trigger artwork-preview"
+                            type="button"
+                            data-artwork-id="002"
+                            aria-label="View Threshold"
+                            aria-haspopup="dialog">
+
+                            <img
+                                src="assets/images/artworks/threshold.webp"
+                                alt="An empty underground corridor illuminated by fluorescent lights"
+                                width="1600"
+                                height="1200"
+                                loading="lazy"
+                                decoding="async">
+
+                            <span class="artwork-image-index">
+                                FIG.002
+                            </span>
+
+                            <span class="artwork-open-indicator"
+                                aria-hidden="true">
+                                ↗
+                            </span>
+
+                        </button>
+
+                        <div class="artwork-card-information">
+
+                            <div class="artwork-card-heading">
+                                <span class="artwork-reference">NA_002</span>
+                                <h3>Threshold</h3>
+                            </div>
+
+                            <div class="artwork-metadata">
+                                <span>Liminal</span>
+                                <span>2026</span>
+                            </div>
+
+                        </div>
+
+                        <p class="artwork-description">
+                            An exploration of transitional spaces,
+                            repetition, and the familiarity of
+                            unfamiliar environments.
+                        </p>
+
+                    </article>
+
+                    <!-- Artwork 003 -->
+
+                    <article class="artwork-card"
+                        data-artwork-id="003"
+                        data-category="cyberpunk"
+                        data-reveal>
+
+                        <button class="artwork-trigger artwork-preview"
+                            type="button"
+                            data-artwork-id="003"
+                            aria-label="View After Hours"
+                            aria-haspopup="dialog">
+
+                            <img
+                                src="assets/images/artworks/after-hours.webp"
+                                alt="A futuristic industrial city illuminated by red lights at night"
+                                width="1600"
+                                height="1200"
+                                loading="lazy"
+                                decoding="async">
+
+                            <span class="artwork-image-index">
+                                FIG.003
+                            </span>
+
+                            <span class="artwork-open-indicator"
+                                aria-hidden="true">
+                                ↗
+                            </span>
+
+                        </button>
+
+                        <div class="artwork-card-information">
+
+                            <div class="artwork-card-heading">
+                                <span class="artwork-reference">NA_003</span>
+                                <h3>After Hours</h3>
+                            </div>
+
+                            <div class="artwork-metadata">
+                                <span>Cyberpunk</span>
+                                <span>2026</span>
+                            </div>
+
+                        </div>
+
+                        <p class="artwork-description">
+                            An industrial cityscape exploring
+                            artificial light, urban density,
+                            and nighttime atmosphere.
+                        </p>
+
+                    </article>
+
+                    <!-- Artwork 004 -->
+
+                    <article class="artwork-card"
+                        data-artwork-id="004"
+                        data-category="experimental"
+                        data-reveal>
+
+                        <button class="artwork-trigger artwork-preview"
+                            type="button"
+                            data-artwork-id="004"
+                            aria-label="View Unknown Mass"
+                            aria-haspopup="dialog">
+
+                            <img
+                                src="assets/images/artworks/unknown-mass.webp"
+                                alt="A large dark sphere suspended above a still ocean"
+                                width="1600"
+                                height="1200"
+                                loading="lazy"
+                                decoding="async">
+
+                            <span class="artwork-image-index">
+                                FIG.004
+                            </span>
+
+                            <span class="artwork-open-indicator"
+                                aria-hidden="true">
+                                ↗
+                            </span>
+
+                        </button>
+
+                        <div class="artwork-card-information">
+
+                            <div class="artwork-card-heading">
+                                <span class="artwork-reference">NA_004</span>
+                                <h3>Unknown Mass</h3>
+                            </div>
+
+                            <div class="artwork-metadata">
+                                <span>Experimental</span>
+                                <span>2026</span>
+                            </div>
+
+                        </div>
+
+                        <p class="artwork-description">
+                            A composition built around scale,
+                            geometric simplicity, and unexplained
+                            physical presence.
+                        </p>
+
+                    </article>
+
+                    <!-- Artwork 005 -->
+
+                    <article class="artwork-card"
+                        data-artwork-id="005"
+                        data-category="experimental"
+                        data-reveal>
+
+                        <button class="artwork-trigger artwork-preview"
+                            type="button"
+                            data-artwork-id="005"
+                            aria-label="View Synthetic Form"
+                            aria-haspopup="dialog">
+
+                            <img
+                                src="assets/images/artworks/synthetic-form.webp"
+                                alt="An abstract metallic sculpture with reflective organic surfaces"
+                                width="1600"
+                                height="1200"
+                                loading="lazy"
+                                decoding="async">
+
+                            <span class="artwork-image-index">
+                                FIG.005
+                            </span>
+
+                            <span class="artwork-open-indicator"
+                                aria-hidden="true">
+                                ↗
+                            </span>
+
+                        </button>
+
+                        <div class="artwork-card-information">
+
+                            <div class="artwork-card-heading">
+                                <span class="artwork-reference">NA_005</span>
+                                <h3>Synthetic Form</h3>
+                            </div>
+
+                            <div class="artwork-metadata">
+                                <span>Experimental</span>
+                                <span>2026</span>
+                            </div>
+
+                        </div>
+
+                        <p class="artwork-description">
+                            A material and form study investigating
+                            the relationship between organic geometry
+                            and synthetic surfaces.
+                        </p>
+
+                    </article>
+
+                    <!-- Artwork 006 -->
+
+                    <article class="artwork-card"
+                        data-artwork-id="006"
+                        data-category="environment"
+                        data-reveal>
+
+                        <button class="artwork-trigger artwork-preview"
+                            type="button"
+                            data-artwork-id="006"
+                            aria-label="View Distant Signal"
+                            aria-haspopup="dialog">
+
+                            <img
+                                src="assets/images/artworks/distant-signal.webp"
+                                alt="A remote communication structure in an expansive barren landscape"
+                                width="1600"
+                                height="1200"
+                                loading="lazy"
+                                decoding="async">
+
+                            <span class="artwork-image-index">
+                                FIG.006
+                            </span>
+
+                            <span class="artwork-open-indicator"
+                                aria-hidden="true">
+                                ↗
+                            </span>
+
+                        </button>
+
+                        <div class="artwork-card-information">
+
+                            <div class="artwork-card-heading">
+                                <span class="artwork-reference">NA_006</span>
+                                <h3>Distant Signal</h3>
+                            </div>
+
+                            <div class="artwork-metadata">
+                                <span>Environment</span>
+                                <span>2026</span>
+                            </div>
+
+                        </div>
+
+                        <p class="artwork-description">
+                            An atmospheric landscape examining
+                            distance, communication, and the
+                            presence of technology in isolation.
+                        </p>
+
+                    </article>
+
+                </div>
+
+                <!-- Empty filter state -->
+
+                <div class="archive-empty-state"
+                    id="archive-empty-state"
+                    hidden>
+
+                    <span>INDEX_ERROR: 000</span>
+
+                    <h3>No matching entries.</h3>
+
+                    <p>
+                        Select another category to continue exploring.
+                    </p>
+
+                    <button class="text-button"
+                        id="reset-filters"
+                        type="button">
+                        Reset filters
+                    </button>
+
+                </div>
+
+                <!-- Focus mode navigation -->
+
+                <div class="focus-navigation"
+                    id="focus-navigation"
+                    hidden>
+
+                    <button type="button"
+                        id="focus-previous"
+                        aria-label="Previous artwork">
+                        ← Previous
+                    </button>
+
+                    <span id="focus-position" aria-live="polite">
+                        01 / 06
+                    </span>
+
+                    <button type="button"
+                        id="focus-next"
+                        aria-label="Next artwork">
+                        Next →
+                    </button>
+
+                </div>
+
+                <div class="archive-end-marker">
+
+                    <span class="status-indicator"
+                        aria-hidden="true">
+                    </span>
+
+                    <span>END OF CURRENT INDEX</span>
+
+                    <span>VOL.001</span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ====================================
+             04 — CREATIVE PROCESS
+        ===================================== -->
+
+        <section class="process-section"
+            id="process"
+            aria-labelledby="process-title">
+
+            <div class="section-container">
+
+                <div class="section-header" data-reveal>
+
+                    <span class="section-number">
+                        03 / DEVELOPMENT LOG
+                    </span>
+
+                    <h2 id="process-title">
+                        BEHIND THE FRAME.
+                    </h2>
+
+                    <p>
+                        From initial observation to final composition.
+                    </p>
+
+                </div>
+
+                <div class="process-layout">
+
+                    <figure class="process-visual" data-reveal>
+
+                        <img
+                            src="assets/images/artworks/process-study.webp"
+                            alt="Concept development image showing the wireframe and geometry of a digital environment"
+                            width="1600"
+                            height="1200"
+                            loading="lazy"
+                            decoding="async">
+
+                        <figcaption>
+                            <span>PROCESS_REF: 001</span>
+                            <span>STRUCTURAL STUDY</span>
+                        </figcaption>
+
+                    </figure>
+
+                    <ol class="process-list">
+
+                        <li class="process-entry" data-reveal>
+
+                            <span class="process-number">01</span>
+
+                            <div>
+                                <h3>Observation</h3>
+                                <p>
+                                    Collecting visual references,
+                                    studying environments, and
+                                    identifying the atmosphere
+                                    behind a concept.
+                                </p>
+                            </div>
+
+                        </li>
+
+                        <li class="process-entry" data-reveal>
+
+                            <span class="process-number">02</span>
+
+                            <div>
+                                <h3>Construction</h3>
+                                <p>
+                                    Establishing composition,
+                                    perspective, geometry,
+                                    and spatial relationships.
+                                </p>
+                            </div>
+
+                        </li>
+
+                        <li class="process-entry" data-reveal>
+
+                            <span class="process-number">03</span>
+
+                            <div>
+                                <h3>Atmosphere</h3>
+                                <p>
+                                    Developing lighting,
+                                    materials, color, and
+                                    environmental depth.
+                                </p>
+                            </div>
+
+                        </li>
+
+                        <li class="process-entry" data-reveal>
+
+                            <span class="process-number">04</span>
+
+                            <div>
+                                <h3>Refinement</h3>
+                                <p>
+                                    Reviewing the composition,
+                                    refining details, and
+                                    preparing the final image.
+                                </p>
+                            </div>
+
+                        </li>
+
+                    </ol>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ====================================
+             05 — ABOUT THE ARCHIVE
+        ===================================== -->
+
+        <section class="about-section"
+            id="about"
+            aria-labelledby="about-title">
+
+            <div class="section-container">
+
+                <div class="section-header" data-reveal>
+
+                    <span class="section-number">
+                        04 / ARCHIVE ORIGIN
+                    </span>
+
+                    <h2 id="about-title">
+                        BEHIND THE ARCHIVE.
+                    </h2>
+
+                </div>
+
+                <div class="about-layout">
+
+                    <div class="about-identity" data-reveal>
+
+                        <span class="identity-label">
+                            ARCHIVE / OPERATOR
+                        </span>
+
+                        <span class="artist-name">
+                            NULLNAV
+                        </span>
+
+                        <p>
+                            Digital art &amp; visual exploration
+                        </p>
+
+                        <div class="identity-status">
+                            <span class="status-indicator"
+                                aria-hidden="true">
+                            </span>
+                            Independent creative project
+                        </div>
+
+                    </div>
+
+                    <div class="about-content" data-reveal>
+
+                        <p class="about-lead">
+                            An exploration of the spaces between
+                            reality, imagination, and digital form.
+                        </p>
+
+                        <p>
+                            NULL/ARCHIVE is an independent creative
+                            project focused on atmospheric environments,
+                            liminal spaces, futuristic concepts, and
+                            experimental compositions.
+                        </p>
+
+                        <p>
+                            The archive serves as an evolving record
+                            of visual exploration, documenting ideas
+                            as they develop through different creative
+                            processes and digital mediums.
+                        </p>
+
+                        <div class="creative-disciplines">
+
+                            <h3>Areas of exploration</h3>
+
+                            <ul>
+                                <li>Environment design</li>
+                                <li>Atmospheric composition</li>
+                                <li>Digital worldbuilding</li>
+                                <li>Experimental visualization</li>
+                            </ul>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ====================================
+             06 — CONTACT
+        ===================================== -->
+
+        <section class="contact-section"
+            id="contact"
+            aria-labelledby="contact-title">
+
+            <div class="section-container">
+
+                <div class="contact-topbar">
+
+                    <span class="section-number">
+                        05 / COMMUNICATION
+                    </span>
+
+                    <span>CHANNEL_OPEN</span>
+
+                </div>
+
+                <div class="contact-content" data-reveal>
+
+                    <p class="section-label">
+                        CREATIVE INQUIRIES / COLLABORATIONS
+                    </p>
+
+                    <h2 id="contact-title">
+                        ESTABLISH
+                        <span>CONTACT.</span>
+                    </h2>
+
+                    <p>
+                        For creative conversations, collaborations,
+                        and project inquiries.
+                    </p>
+
+                    <a class="contact-button"
+                        href="https://www.instagram.com/nullnav/"
+                        target="_blank"
+                        rel="noopener noreferrer">
+
+                        Get in touch
+                        <span aria-hidden="true">↗</span>
+
+                    </a>
+
+                </div>
+
+                <div class="contact-socials">
+
+                    <span class="section-label">
+                        EXTERNAL CHANNELS
+                    </span>
+
+                    <ul class="social-links">
+
+                        <li>
+                            <a href="https://www.instagram.com/nullnav/"
+                                target="_blank"
+                                rel="noopener noreferrer">
+                                Instagram
+                                <span aria-hidden="true">↗</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="https://www.tiktok.com/@nullnav"
+                                target="_blank"
+                                rel="noopener noreferrer">
+                                TikTok
+                                <span aria-hidden="true">↗</span>
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- ========================================
+         SYSTEM FOOTER
+    ========================================= -->
+
+    <footer class="site-footer">
+
+        <div class="footer-container">
+
+            <div class="footer-identity">
+
+                <a class="footer-logo" href="#home">
+                    NULL/ARCHIVE
+                </a>
+
+                <p>
+                    Independent visual archive.
+                </p>
+
+            </div>
+
+            <div class="footer-information">
+
+                <span>
+                    PORTFOLIO CONCEPT / VOL.001
+                </span>
+
+                <span>
+                    Designed and developed by NullNav.
+                </span>
+
+                <span>
+                    © <span id="current-year">2026</span> NULL/ARCHIVE
+                </span>
+
+            </div>
+
+            <a class="back-to-top" href="#home">
+                Back to top
+                <span aria-hidden="true">↑</span>
+            </a>
+
+        </div>
+
+        <div class="footer-system-bar">
+
+            <span>SYS_STATUS: ONLINE</span>
+
+            <span>END OF TRANSMISSION</span>
+
+            <span>BUILD_001</span>
+
+        </div>
+
+    </footer>
+
+    <!-- ========================================
+         FULLSCREEN ARTWORK VIEWER
+    ========================================= -->
+
+    <dialog class="artwork-viewer"
+        id="artwork-viewer"
+        aria-labelledby="viewer-title">
+
+        <div class="viewer-container">
+
+            <header class="viewer-header">
+
+                <div class="viewer-header-information">
+
+                    <span>NULL/ARCHIVE</span>
+
+                    <span id="viewer-reference">
+                        NA_001
+                    </span>
+
+                </div>
+
+                <button class="viewer-close"
+                    id="viewer-close"
+                    type="button"
+                    aria-label="Close artwork viewer">
+
+                    Close
+                    <span aria-hidden="true">×</span>
+
+                </button>
+
+            </header>
+
+            <div class="viewer-body">
+
+                <div class="viewer-image-container">
+
+                    <img
+                        id="viewer-image"
+                        class="viewer-image"
+                        alt=""
+                        hidden>
+
+                </div>
+
+                <aside class="viewer-information">
+
+                    <span class="section-label">
+                        ARCHIVE ENTRY
+                    </span>
+
+                    <h2 id="viewer-title">
+                        Artwork details
+                    </h2>
+
+                    <p id="viewer-description"></p>
+
+                    <dl class="viewer-metadata">
+
+                        <div>
+                            <dt>Reference</dt>
+                            <dd id="viewer-id">—</dd>
+                        </div>
+
+                        <div>
+                            <dt>Category</dt>
+                            <dd id="viewer-category">—</dd>
+                        </div>
+
+                        <div>
+                            <dt>Year</dt>
+                            <dd id="viewer-year">—</dd>
+                        </div>
+
+                        <div>
+                            <dt>Medium</dt>
+                            <dd id="viewer-medium">—</dd>
+                        </div>
+
+                    </dl>
+
+                </aside>
+
+            </div>
+
+            <footer class="viewer-footer">
+
+                <button class="viewer-navigation-button"
+                    id="viewer-previous"
+                    type="button"
+                    aria-label="View previous artwork">
+
+                    <span aria-hidden="true">←</span>
+                    Previous
+
+                </button>
+
+                <span id="viewer-position" aria-live="polite">
+                    01 / 06
+                </span>
+
+                <button class="viewer-navigation-button"
+                    id="viewer-next"
+                    type="button"
+                    aria-label="View next artwork">
+
+                    Next
+                    <span aria-hidden="true">→</span>
+
+                </button>
+
+            </footer>
+
+        </div>
+
+    </dialog>
+
+    <!-- ========================================
+         COMMAND PALETTE
+    ========================================= -->
+
+    <dialog class="command-palette"
+        id="command-palette"
+        aria-labelledby="command-title">
+
+        <div class="command-container">
+
+            <header class="command-header">
+
+                <h2 id="command-title">
+                    Archive commands
+                </h2>
+
+                <button class="command-close"
+                    id="command-close"
+                    type="button"
+                    aria-label="Close command palette">
+                    ×
+                </button>
+
+            </header>
+
+            <div class="command-search">
+
+                <label for="command-input">
+                    Search commands
+                </label>
+
+                <input
+                    type="search"
+                    id="command-input"
+                    placeholder="Enter a command..."
+                    autocomplete="off"
+                    spellcheck="false">
+
+            </div>
+
+            <div class="command-results"
+                id="command-results">
+
+                <span class="command-group-label">
+                    NAVIGATION
+                </span>
+
+                <button class="command-option"
+                    type="button"
+                    data-command="navigate"
+                    data-target="#home">
+
+                    <span>Go to home</span>
+                    <span aria-hidden="true">↗</span>
+
+                </button>
+
+                <button class="command-option"
+                    type="button"
+                    data-command="navigate"
+                    data-target="#archive">
+
+                    <span>Explore archive</span>
+                    <span aria-hidden="true">↗</span>
+
+                </button>
+
+                <button class="command-option"
+                    type="button"
+                    data-command="navigate"
+                    data-target="#process">
+
+                    <span>View creative process</span>
+                    <span aria-hidden="true">↗</span>
+
+                </button>
+
+                <button class="command-option"
+                    type="button"
+                    data-command="navigate"
+                    data-target="#about">
+
+                    <span>About the archive</span>
+                    <span aria-hidden="true">↗</span>
+
+                </button>
+
+                <button class="command-option"
+                    type="button"
+                    data-command="navigate"
+                    data-target="#contact">
+
+                    <span>Establish contact</span>
+                    <span aria-hidden="true">↗</span>
+
+                </button>
+
+                <span class="command-group-label">
+                    VIEW MODES
+                </span>
+
+                <button class="command-option"
+                    type="button"
+                    data-command="view"
+                    data-target="grid">
+
+                    <span>Switch to grid view</span>
+
+                </button>
+
+                <button class="command-option"
+                    type="button"
+                    data-command="view"
+                    data-target="index">
+
+                    <span>Switch to index view</span>
+
+                </button>
+
+                <button class="command-option"
+                    type="button"
+                    data-command="view"
+                    data-target="focus">
+
+                    <span>Switch to focus view</span>
+
+                </button>
+
+            </div>
+
+            <p class="command-empty-state"
+                id="command-empty-state"
+                role="status"
+                hidden>
+
+                No matching commands.
+
+            </p>
+
+            <footer class="command-footer">
+
+                <span>
+                    <kbd>↑</kbd>
+                    <kbd>↓</kbd>
+                    Navigate
+                </span>
+
+                <span>
+                    <kbd>Enter</kbd>
+                    Select
+                </span>
+
+                <span>
+                    <kbd>Esc</kbd>
+                    Close
+                </span>
+
+            </footer>
+
+        </div>
+
+    </dialog>
+
+    <!-- JavaScript fallback -->
+
+    <noscript>
+
+        <div class="noscript-notice">
+
+            The artwork archive remains available, but interactive
+            viewing modes and artwork details require JavaScript.
+
+        </div>
+
+    </noscript>
+
+</body>
+
+</html>
