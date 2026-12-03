@@ -1,0 +1,39 @@
+
+# Operating system files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Editor settings
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.log
+*.swp
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Dependencies and build output
+node_modules/
+dist/
+.cache/
+
+# Blender source and backup files
+*.blend
+*.blend1
+*.blend2
+
+# Local working assets
+assets/raw/
+assets/drafts/
+
+# Local development certificates
+*.pem
+*.key
